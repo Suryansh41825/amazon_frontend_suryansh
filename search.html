@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search results – Amazon.in clone</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main" class="search-page">
+    <div class="results-bar">
+      <p id="results-count" aria-live="polite"></p>
+      <label class="sort">
+        Sort by:
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Avg. Customer Review</option>
+          <option value="discount">Discount</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="search-layout">
+      <aside id="filters" class="filters" aria-label="Filters"></aside>
+      <section class="results-section">
+        <h1 id="results-title">Results</h1>
+        <div id="results" class="results-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
